@@ -8,7 +8,7 @@ Wattmeter 是 Windows 筆電用的功耗表。打開後會即時顯示筆電現�
 
 有兩種畫面可以切換：資訊完整的詳細視窗，以及一直浮在其他視窗上面的小視窗（畫面上叫 HUD）。不需要系統管理員權限，除了 Python（執行這個程式要用的免費軟體）以外，不用再安裝別的東西。
 
-這個頁面只介紹功能。完整的程式已經做好並且在使用，程式碼沒有公開，有興趣的話可以[聯絡我](https://github.com/twtimlee/Wattmeter-Public/issues/new)。
+這個頁面只介紹功能。完整的程式已經做好並且在使用，程式碼沒有公開，有興趣的話可以寄信聯絡我：[timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ![Wattmeter 的詳細視窗：上排是總耗電、供電輸入、電池和累計電費，中間是功耗歷史圖和各部分的瓦數，下排是 CPU、獨立顯卡、螢幕與程式耗電排行](https://raw.githubusercontent.com/twtimlee/Wattmeter-Public/images/detail.png)
 
@@ -65,7 +65,7 @@ Wattmeter 是 Windows 筆電用的功耗表。打開後會即時顯示筆電現�
 
 ## 聯絡
 
-對完整版有興趣，或想問功能怎麼運作，可以[開一則 Issue](https://github.com/twtimlee/Wattmeter-Public/issues/new)（GitHub 上的留言，需要帳號）。Issue 的內容所有人都看得到，請不要寫個人資料。
+對完整版有興趣，或想問功能怎麼運作，可以寄信到 [timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ---
 
@@ -77,7 +77,7 @@ It also tells you roughly how much the power adapter is supplying, how long the 
 
 You can switch between two views: a detailed window with all the information, and a small window that stays on top of your other windows (called the HUD). It needs no administrator rights, and nothing to install apart from Python, the free software that runs it.
 
-This page only introduces the program. The full version works and is in use, but its source code is not public. If you are interested, you can [contact me](https://github.com/twtimlee/Wattmeter-Public/issues/new).
+This page only introduces the program. The full version works and is in use, but its source code is not public. If you are interested, email me at [timlee@muse.ai](mailto:timlee@muse.ai).
 
 ![The detailed window: total power, power input, battery and electricity cost in the top row, the history chart and the breakdown by part in the middle, and CPU, graphics, screen and per-program ranking at the bottom](https://raw.githubusercontent.com/twtimlee/Wattmeter-Public/images/detail.png)
 
@@ -134,4 +134,4 @@ On battery, all power comes from the battery, which does have a gauge, so the to
 
 ### Contact
 
-If you are interested in the full version or want to ask how something works, please [open an Issue](https://github.com/twtimlee/Wattmeter-Public/issues/new) (a public message on GitHub, which needs an account). Issues are visible to everyone, so please do not include personal data.
+If you are interested in the full version or want to ask how something works, email [timlee@muse.ai](mailto:timlee@muse.ai).
